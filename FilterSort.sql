@@ -1,0 +1,4 @@
+SELECT *
+FROM Services
+WHERE Price > 1000
+ORDER BY Price DESC
